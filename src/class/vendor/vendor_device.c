@@ -141,6 +141,7 @@ bool tud_vendor_n_read_xfer(uint8_t idx) {
 
     #else
   // Non-FIFO mode
+  usbd_edpt_rx_consume(p_itf->rhport, p_itf->ep_out); // arming a new receive relinquishes the previous data
   TU_VERIFY(usbd_edpt_claim(p_itf->rhport, p_itf->ep_out));
   return usbd_edpt_xfer(p_itf->rhport, p_itf->ep_out, _vendord_epbuf[idx].epout, p_itf->rx_xfer_len, false);
     #endif

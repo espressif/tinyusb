@@ -797,6 +797,11 @@
   #define CFG_TUD_VENDOR          0
 #endif
 
+// Enable TinyUSB v0.19 API compatibility (e.g. tud_vendor_rx_cb uint16_t bufsize)
+#ifndef CFG_TUD_API_V0_19_COMPAT
+  #define CFG_TUD_API_V0_19_COMPAT  0
+#endif
+
 #ifndef CFG_TUD_USBTMC
   #define CFG_TUD_USBTMC          0
 #endif

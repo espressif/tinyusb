@@ -384,7 +384,7 @@
 // A guard cannot cover interrupt blocking in the millisecond range: keep T_irq short instead.
 #ifndef CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE
   #ifndef CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT
-    #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT 0
+    #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT 48
   #endif
 
   #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT

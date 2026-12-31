@@ -384,7 +384,7 @@
 // A guard cannot cover interrupt blocking in the millisecond range: keep T_irq short instead.
 #ifndef CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE
   #ifndef CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT
-    #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT 0
+    #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT 48
   #endif
 
   #define CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE CFG_TUD_DWC2_DMA_SETUP_GUARD_SIZE_DEFAULT
@@ -795,6 +795,11 @@
 
 #ifndef CFG_TUD_VENDOR
   #define CFG_TUD_VENDOR          0
+#endif
+
+// Enable TinyUSB v0.19 API compatibility (e.g. tud_vendor_rx_cb uint16_t bufsize)
+#ifndef CFG_TUD_API_V0_19_COMPAT
+  #define CFG_TUD_API_V0_19_COMPAT  0
 #endif
 
 #ifndef CFG_TUD_USBTMC
